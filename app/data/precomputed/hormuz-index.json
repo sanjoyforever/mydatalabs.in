@@ -1,12 +1,12 @@
 {
   "live_values": {
-    "brent": 92.05999755859375,
-    "ttf_gas": 89.8499984741211,
-    "vix": 18.239999771118164,
-    "ship_traffic": 27.0
+    "brent": 88.1500015258789,
+    "ttf_gas": 67.17500305175781,
+    "vix": 15.680000305175781,
+    "ship_traffic": 26.0
   },
-  "live_values_at": "2026-11-12",
-  "portwatch_week_end": "2026-11-08",
+  "live_values_at": "2026-12-24",
+  "portwatch_week_end": "2026-12-20",
   "sentiment": {
     "available": true,
     "week_start": "2026-11-09",
@@ -187,6 +187,7 @@
     181.3,
     180.5,
     180.4,
-    181.4
+    181.4,
+    null
   ]
 }
