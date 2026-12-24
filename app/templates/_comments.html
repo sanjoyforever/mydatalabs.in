@@ -32,7 +32,7 @@
           </article>
         {% endfor %}
       {% else %}
-        <div class="lab-comments-empty">No observations published yet. Be the first to share an observation.</div>
+        <div class="lab-comments-empty">See a flaw in the data, a missing variable, or a better source? Leave a short note below.</div>
       {% endif %}
     </div>
 
@@ -112,7 +112,7 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  margin-bottom: 32px;
+  margin-bottom: 20px;
   width: 100%;
 }
 .lab-comment-card {
@@ -162,13 +162,12 @@
   margin-bottom: 4px;
 }
 .lab-comments-empty {
-  padding: 28px 24px;
-  text-align: center;
-  background: var(--surface-card);
-  border: 1px dashed var(--border-subtle);
-  border-radius: var(--canvas-radius, 8px);
-  color: var(--text-muted);
-  font-size: 0.92rem;
+  padding: 14px 18px;
+  background: transparent;
+  border-left: 2px solid var(--border-subtle);
+  color: var(--text-sub);
+  font-size: 0.9rem;
+  line-height: 1.5;
   width: 100%;
   box-sizing: border-box;
 }
@@ -329,7 +328,7 @@
   function renderComments(comments) {
     if (!listEl) return;
     if (!comments || comments.length === 0) {
-      listEl.innerHTML = '<div class="lab-comments-empty">No observations published yet. Be the first to share an observation.</div>';
+      listEl.innerHTML = '<div class="lab-comments-empty">See a flaw in the data, a missing variable, or a better source? Leave a short note below.</div>';
       return;
     }
 
