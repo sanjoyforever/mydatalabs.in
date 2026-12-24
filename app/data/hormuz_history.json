@@ -602,14 +602,14 @@
     },
     {
       "week_start": "2026-12-21",
-      "score": 170.1,
+      "score": 174.0,
       "level_label": "Severe",
       "level_status": "serious",
       "raw_values": {
-        "brent": 88.1500015258789,
+        "brent": 88.11000061035156,
         "ship_traffic": 26.0,
-        "war_risk": 7.5,
-        "tanker_freight": 1360.0,
+        "war_risk": 7.0,
+        "tanker_freight": 4315.0,
         "ttf_gas": 67.17500305175781,
         "vix": 15.680000305175781,
         "reroutes": 24.0
@@ -617,10 +617,10 @@
     }
   ],
   "series_source_notes": {
-    "brent": "Baseline 64.77 $/bbl (Yahoo Finance / ICE (BZ=F), 2026-01-01/2026-01-31). Latest 88.15 $/bbl as of 2026-12-24, +36% vs baseline. Fetched automatically.",
+    "brent": "Baseline 64.77 $/bbl (Yahoo Finance / ICE (BZ=F), 2026-01-01/2026-01-31). Latest 88.11 $/bbl as of 2026-12-24, +36% vs baseline. Fetched automatically.",
     "ship_traffic": "Baseline 616 transits/wk (IMF PortWatch, 2026-01-01/2026-01-31). Latest 26 transits/wk as of 2026-12-20, 4% of baseline. 15 vessels/day x 7, published 2026-07-19. Used only if the PortWatch feed is unreachable. Fetched automatically; the hand-entered figure is held only as a fallback for feed outages. Weekly values before the 2026-07-26 revision were re-anchored from a previously published series rather than measured.",
-    "war_risk": "Baseline 0.25 % hull value (Marsh / market brokers, 2026-01-01/2026-01-31). Latest 7.5 % hull value as of 2026-07-22 per Marsh (Marcus Baker, global head of marine), +2900% vs baseline. Low end of the 7.5-10% of hull range quoted for Hormuz transits. Weekly values before the 2026-07-26 revision were re-anchored from a previously published series rather than measured. Currently flagged stale.",
-    "tanker_freight": "Baseline 900 index (Baltic Exchange, 2026-01-01/2026-01-31). Latest 1360 index as of 2026-07-20, +51% vs baseline. Currently flagged stale.",
+    "war_risk": "Baseline 0.25 % hull value (Marsh / market brokers, 2026-01-01/2026-01-31). Latest 7 % hull value as of 2026-12-18 per McGill and Partners (David Smith, head of marine, via Bloomberg/gCaptain), +2700% vs baseline. Spot war-risk premium rose from ~5% to ~7% of hull value per transit (~$7M on a $100M tanker) following renewed tanker attacks in December 2026; no-claims bonuses also cut from ~50% to ~25%. Weekly values before the 2026-07-26 revision were re-anchored from a previously published series rather than measured.",
+    "tanker_freight": "Baseline 900 index (Baltic Exchange, 2026-01-01/2026-01-31). Latest 4315 index as of 2026-12-22 per Baltic Exchange (BDTI.BI via Barchart), +379% vs baseline. BDTI close on 2026-12-22 (-0.46% d/d; down from 4,351 on 2026-12-18, 5,035 on 2026-12-11, and 5,178 on 2026-12-04). Saturated at the +75% cap (1,575).",
     "ttf_gas": "Baseline 34.11 EUR/MWh (Yahoo Finance / ICE (TTF=F), 2026-01-01/2026-01-31). Latest 67.18 EUR/MWh as of 2026-12-24, +97% vs baseline. Fetched automatically.",
     "vix": "Baseline 16.05 (Yahoo Finance / CBOE (^VIX), 2026-01-01/2026-01-31). Latest 15.68 as of 2026-12-24, -2% vs baseline. Fetched automatically.",
     "reroutes": "Baseline 8 % of traffic (AIS / Vortexa, 2026-01-01/2026-01-31). Latest 24 % of traffic as of 2026-07-20, +200% vs baseline. Currently flagged stale."
