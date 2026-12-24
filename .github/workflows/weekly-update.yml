@@ -56,7 +56,17 @@ jobs:
           python update_data.py --check-manual | tee manual_check.txt
 
       - name: Update Hormuz Crisis Index (HMX-INDEX)
-        run: python update_data.py --local
+        run: |
+          for attempt in 1 2 3; do
+            if python update_data.py --local; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Attempt $attempt failed (likely transient Yahoo rate-limit); waiting 25s before retry..."
+              sleep 25
+            fi
+          done
+          exit 1
 
       - name: Update Airline Pressure Index (API-INDEX)
         id: aviation
