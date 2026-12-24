@@ -1,7 +1,7 @@
 {
   "overview": {
-    "as_of_date": "2026-10-05",
-    "total_days_analyzed": 2835,
+    "as_of_date": "2026-11-24",
+    "total_days_analyzed": 2885,
     "metrics_tracked": 41,
     "actual_2024_nda": 293,
     "actual_2024_india": 234,
@@ -9,105 +9,105 @@
     "majority_threshold": 272,
     "latest_forecast": {
       "point_estimate": {
-        "composite_sentiment": -28.191,
-        "governance_score": 35.9,
+        "composite_sentiment": -24.165,
+        "governance_score": 37.92,
         "projected_vote_share": {
-          "NDA": 43.21,
-          "INDIA": 41.99,
-          "OTHERS": 14.8
+          "NDA": 43.36,
+          "INDIA": 41.88,
+          "OTHERS": 14.76
         },
         "predicted_seats": {
-          "NDA": 274,
-          "INDIA": 253,
+          "NDA": 276,
+          "INDIA": 251,
           "OTHERS": 16
         }
       },
       "confidence_intervals": {
         "NDA": {
-          "p5": 247,
-          "p50": 274,
-          "p95": 300
+          "p5": 249,
+          "p50": 276,
+          "p95": 302
         },
         "INDIA": {
-          "p5": 228,
-          "p50": 253,
-          "p95": 279
+          "p5": 226,
+          "p50": 251,
+          "p95": 277
         }
       },
       "majority_probability": {
-        "NDA": 0.55445,
-        "INDIA": 0.11965,
-        "HUNG": 0.3259
+        "NDA": 0.6048,
+        "INDIA": 0.0951,
+        "HUNG": 0.3001
       },
       "n_simulations": 20000
     }
   },
   "trend_analytics": {
-    "as_of_date": "2026-10-05",
+    "as_of_date": "2026-11-24",
     "majority_threshold": 272,
     "series": {
       "NDA_proj_seats": {
         "series": "NDA_proj_seats",
-        "as_of_date": "2026-10-05",
-        "current_estimate": 274,
-        "previous_estimate": 274,
+        "as_of_date": "2026-11-24",
+        "current_estimate": 276,
+        "previous_estimate": 276,
         "day_change": 0.0,
-        "ma_7d": 274.0,
-        "ma_30d": 273.9,
-        "trend_slope_per_day": -0.0024,
-        "trend_slope_r2": 0.0029,
-        "trend_slope_t_stat": -0.2836,
-        "trend_direction": "flat",
-        "trend_30d_total": -0.0734,
-        "volatility": 0.3714,
-        "momentum": 0.1,
-        "momentum_z": 0.2484,
+        "ma_7d": 276.0,
+        "ma_30d": 275.3667,
+        "trend_slope_per_day": 0.0563,
+        "trend_slope_r2": 0.6492,
+        "trend_slope_t_stat": 7.1991,
+        "trend_direction": "rising",
+        "trend_30d_total": 1.6885,
+        "volatility": 0.4901,
+        "momentum": 0.6333,
+        "momentum_z": 1.0299,
         "roc_14d": 1.0,
-        "window_high": 275,
-        "window_low": 273,
-        "history_days": 2835
+        "window_high": 276,
+        "window_low": 274,
+        "history_days": 2885
       },
       "INDIA_proj_seats": {
         "series": "INDIA_proj_seats",
-        "as_of_date": "2026-10-05",
-        "current_estimate": 253,
-        "previous_estimate": 253,
+        "as_of_date": "2026-11-24",
+        "current_estimate": 251,
+        "previous_estimate": 251,
         "day_change": 0.0,
-        "ma_7d": 253.0,
-        "ma_30d": 253.2333,
-        "trend_slope_per_day": -0.0109,
-        "trend_slope_r2": 0.0498,
-        "trend_slope_t_stat": -1.211,
-        "trend_direction": "flat",
-        "trend_30d_total": -0.327,
-        "volatility": 0.4138,
-        "momentum": -0.2333,
-        "momentum_z": -0.5424,
+        "ma_7d": 251.2857,
+        "ma_30d": 252.0,
+        "trend_slope_per_day": -0.0592,
+        "trend_slope_r2": 0.6559,
+        "trend_slope_t_stat": -7.3052,
+        "trend_direction": "falling",
+        "trend_30d_total": -1.7753,
+        "volatility": 0.4901,
+        "momentum": -0.7143,
+        "momentum_z": -1.1104,
         "roc_14d": -1.0,
-        "window_high": 254,
-        "window_low": 253,
-        "history_days": 2835
+        "window_high": 253,
+        "window_low": 251,
+        "history_days": 2885
       },
       "composite_sentiment": {
         "series": "composite_sentiment",
-        "as_of_date": "2026-10-05",
-        "current_estimate": -28,
-        "previous_estimate": -28,
-        "day_change": -0.028,
-        "ma_7d": -27.6954,
-        "ma_30d": -27.7484,
-        "trend_slope_per_day": -0.0019,
-        "trend_slope_r2": 0.0006,
-        "trend_slope_t_stat": -0.1338,
-        "trend_direction": "flat",
-        "trend_30d_total": -0.0578,
-        "volatility": 0.4724,
-        "momentum": 0.053,
-        "momentum_z": 0.079,
-        "roc_14d": 1.232,
-        "window_high": -26,
-        "window_low": -29,
-        "history_days": 2835
+        "as_of_date": "2026-11-24",
+        "current_estimate": -24,
+        "previous_estimate": -24,
+        "day_change": -0.151,
+        "ma_7d": -24.1799,
+        "ma_30d": -25.0229,
+        "trend_slope_per_day": 0.0921,
+        "trend_slope_r2": 0.8303,
+        "trend_slope_t_stat": 11.7058,
+        "trend_direction": "rising",
+        "trend_30d_total": 2.7634,
+        "volatility": 0.2852,
+        "momentum": 0.8431,
+        "momentum_z": 0.9474,
+        "roc_14d": 0.488,
+        "window_high": -24,
+        "window_low": -27,
+        "history_days": 2885
       }
     }
   },
@@ -483,47 +483,47 @@
   },
   "insights": {
     "summary": {
-      "as_of_date": "2026-10-05",
+      "as_of_date": "2026-11-24",
       "headlines": [
-        "NDA projects to 274 seats (\u00b126 at 90% confidence), 19 below its 2024 result of 293.",
-        "The most likely outcome is an NDA majority at 55%, with a hung parliament at 33%. The projection has sat above the 272 line for 1764 consecutive days.",
-        "The 30-day trend is flat: the -0.002 seats/day slope is not statistically distinguishable from zero (t=-0.3).",
-        "The composite sentiment index reads -28 on a \u00b1100 scale, against -27.7 on the 30-day average. Daily volatility is 0.37 seats, so moves under roughly 0.7 seats are inside the day-to-day noise.",
-        "The single heaviest drag is \"Current expenses have become difficult to manage\" at 68.2% of respondents, contributing -10.7 index points."
+        "NDA projects to 276 seats (\u00b126 at 90% confidence), 17 below its 2024 result of 293.",
+        "The most likely outcome is an NDA majority at 60%, with a hung parliament at 30%. The projection has sat above the 272 line for 1814 consecutive days.",
+        "The 30-day trend is rising at +0.056 seats/day (+1.7 seats over the window, R\u00b2 0.65), with the 7-day average above the 30-day by 0.6 seats.",
+        "The composite sentiment index reads -24 on a \u00b1100 scale, against -25.0 on the 30-day average. Daily volatility is 0.49 seats, so moves under roughly 1.0 seats are inside the day-to-day noise.",
+        "The single heaviest drag is \"Current expenses have become difficult to manage\" at 67.1% of respondents, contributing -10.5 index points."
       ],
       "drivers": {
         "negative": [
           {
             "metric": "Current expenses have become difficult to manage",
-            "share": 68.25,
-            "contribution": -10.725
+            "share": 67.09,
+            "contribution": -10.543
           },
           {
             "metric": "My life & the country both are in a poor state",
-            "share": 31.93,
-            "contribution": -6.842
+            "share": 29.23,
+            "contribution": -6.264
           },
           {
-            "metric": "Will Deteriorate",
-            "share": 32.66,
-            "contribution": -6.065
+            "metric": "Income went down while the expenditure went up",
+            "share": 38.8,
+            "contribution": -5.543
           }
         ],
         "positive": [
           {
-            "metric": "The country is moving forward and my life too",
-            "share": 37.02,
-            "contribution": 5.95
+            "metric": "Will Improve",
+            "share": 36.1,
+            "contribution": 6.704
           },
           {
-            "metric": "Will Improve",
-            "share": 31.77,
-            "contribution": 5.9
+            "metric": "The country is moving forward and my life too",
+            "share": 38.35,
+            "contribution": 6.163
           },
           {
             "metric": "Improved",
-            "share": 27.33,
-            "contribution": 4.35
+            "share": 31.27,
+            "contribution": 4.978
           }
         ]
       },
@@ -534,22 +534,22 @@
         "The model is national uniform swing. It has no seat-level or state-level contest data, so it cannot see alliance arithmetic or candidate effects."
       ],
       "figures": {
-        "nda_seats": 274,
-        "india_seats": 253,
+        "nda_seats": 276,
+        "india_seats": 251,
         "others_seats": 16,
-        "nda_vs_last_election": -19,
+        "nda_vs_last_election": -17,
         "nda_ci": [
-          247,
-          300
+          249,
+          302
         ],
-        "prob_nda_majority": 0.55445,
-        "prob_hung": 0.3259,
-        "prob_india_majority": 0.11965,
-        "trend_slope_per_day": -0.0024,
-        "trend_direction": "flat",
-        "volatility": 0.3714,
-        "momentum": 0.1,
-        "composite": -28
+        "prob_nda_majority": 0.6048,
+        "prob_hung": 0.3001,
+        "prob_india_majority": 0.0951,
+        "trend_slope_per_day": 0.0563,
+        "trend_direction": "rising",
+        "volatility": 0.4901,
+        "momentum": 0.6333,
+        "composite": -24
       }
     },
     "impacts": {
@@ -566,7 +566,7 @@
           "post_seats": 300.6,
           "impact_seats": 5.1,
           "impact_composite": 9.78,
-          "z": 2.6,
+          "z": 2.62,
           "partial": false,
           "post_days_used": 30,
           "direction": "helped NDA",
@@ -621,7 +621,7 @@
           "post_seats": 268.6,
           "impact_seats": -4.5,
           "impact_composite": -8.32,
-          "z": -2.28,
+          "z": -2.29,
           "partial": false,
           "post_days_used": 30,
           "direction": "hurt NDA",
@@ -647,7 +647,7 @@
           "post_seats": 271.7,
           "impact_seats": -4.0,
           "impact_composite": -7.4,
-          "z": -2.02,
+          "z": -2.04,
           "partial": false,
           "post_days_used": 30,
           "direction": "hurt NDA",
@@ -673,7 +673,7 @@
           "post_seats": 273.8,
           "impact_seats": -2.9,
           "impact_composite": -5.57,
-          "z": -1.46,
+          "z": -1.47,
           "partial": false,
           "post_days_used": 30,
           "direction": "hurt NDA",
@@ -26275,208 +26275,658 @@
       "NDA_proj_seats_ma30": 273.9,
       "INDIA_proj_seats_ma7": 253.0,
       "INDIA_proj_seats_ma30": 253.23
+    },
+    {
+      "date": "2026-10-06",
+      "NDA_proj_seats": 274,
+      "INDIA_proj_seats": 253,
+      "NDA_proj_seats_ma7": 274.0,
+      "NDA_proj_seats_ma30": 273.9,
+      "INDIA_proj_seats_ma7": 253.0,
+      "INDIA_proj_seats_ma30": 253.2
+    },
+    {
+      "date": "2026-10-07",
+      "NDA_proj_seats": 273,
+      "INDIA_proj_seats": 254,
+      "NDA_proj_seats_ma7": 273.86,
+      "NDA_proj_seats_ma30": 273.87,
+      "INDIA_proj_seats_ma7": 253.14,
+      "INDIA_proj_seats_ma30": 253.2
+    },
+    {
+      "date": "2026-10-08",
+      "NDA_proj_seats": 274,
+      "INDIA_proj_seats": 254,
+      "NDA_proj_seats_ma7": 273.86,
+      "NDA_proj_seats_ma30": 273.87,
+      "INDIA_proj_seats_ma7": 253.29,
+      "INDIA_proj_seats_ma30": 253.23
+    },
+    {
+      "date": "2026-10-09",
+      "NDA_proj_seats": 274,
+      "INDIA_proj_seats": 253,
+      "NDA_proj_seats_ma7": 273.86,
+      "NDA_proj_seats_ma30": 273.87,
+      "INDIA_proj_seats_ma7": 253.29,
+      "INDIA_proj_seats_ma30": 253.23
+    },
+    {
+      "date": "2026-10-10",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.0,
+      "NDA_proj_seats_ma30": 273.9,
+      "INDIA_proj_seats_ma7": 253.14,
+      "INDIA_proj_seats_ma30": 253.2
+    },
+    {
+      "date": "2026-10-11",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.14,
+      "NDA_proj_seats_ma30": 273.93,
+      "INDIA_proj_seats_ma7": 253.0,
+      "INDIA_proj_seats_ma30": 253.17
+    },
+    {
+      "date": "2026-10-12",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.29,
+      "NDA_proj_seats_ma30": 273.97,
+      "INDIA_proj_seats_ma7": 252.86,
+      "INDIA_proj_seats_ma30": 253.13
+    },
+    {
+      "date": "2026-10-13",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.57,
+      "NDA_proj_seats_ma30": 274.03,
+      "INDIA_proj_seats_ma7": 252.71,
+      "INDIA_proj_seats_ma30": 253.1
+    },
+    {
+      "date": "2026-10-14",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.86,
+      "NDA_proj_seats_ma30": 274.07,
+      "INDIA_proj_seats_ma7": 252.43,
+      "INDIA_proj_seats_ma30": 253.07
+    },
+    {
+      "date": "2026-10-15",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.07,
+      "INDIA_proj_seats_ma7": 252.14,
+      "INDIA_proj_seats_ma30": 253.03
+    },
+    {
+      "date": "2026-10-16",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.14,
+      "NDA_proj_seats_ma30": 274.1,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 253.0
+    },
+    {
+      "date": "2026-10-17",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.14,
+      "NDA_proj_seats_ma30": 274.13,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.97
+    },
+    {
+      "date": "2026-10-18",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.14,
+      "NDA_proj_seats_ma30": 274.17,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.93
+    },
+    {
+      "date": "2026-10-19",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.14,
+      "NDA_proj_seats_ma30": 274.23,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.87
+    },
+    {
+      "date": "2026-10-20",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.3,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.8
+    },
+    {
+      "date": "2026-10-21",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.37,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.73
+    },
+    {
+      "date": "2026-10-22",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.43,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.67
+    },
+    {
+      "date": "2026-10-23",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.47,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.63
+    },
+    {
+      "date": "2026-10-24",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.5,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.57
+    },
+    {
+      "date": "2026-10-25",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.53,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.53
+    },
+    {
+      "date": "2026-10-26",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.57,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.5
+    },
+    {
+      "date": "2026-10-27",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 253,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.6,
+      "INDIA_proj_seats_ma7": 252.14,
+      "INDIA_proj_seats_ma30": 252.5
+    },
+    {
+      "date": "2026-10-28",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 253,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.63,
+      "INDIA_proj_seats_ma7": 252.29,
+      "INDIA_proj_seats_ma30": 252.5
+    },
+    {
+      "date": "2026-10-29",
+      "NDA_proj_seats": 274,
+      "INDIA_proj_seats": 253,
+      "NDA_proj_seats_ma7": 274.86,
+      "NDA_proj_seats_ma30": 274.63,
+      "INDIA_proj_seats_ma7": 252.43,
+      "INDIA_proj_seats_ma30": 252.5
+    },
+    {
+      "date": "2026-10-30",
+      "NDA_proj_seats": 274,
+      "INDIA_proj_seats": 253,
+      "NDA_proj_seats_ma7": 274.71,
+      "NDA_proj_seats_ma30": 274.63,
+      "INDIA_proj_seats_ma7": 252.57,
+      "INDIA_proj_seats_ma30": 252.5
+    },
+    {
+      "date": "2026-10-31",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 253,
+      "NDA_proj_seats_ma7": 274.71,
+      "NDA_proj_seats_ma30": 274.67,
+      "INDIA_proj_seats_ma7": 252.71,
+      "INDIA_proj_seats_ma30": 252.5
+    },
+    {
+      "date": "2026-11-01",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 253,
+      "NDA_proj_seats_ma7": 274.71,
+      "NDA_proj_seats_ma30": 274.7,
+      "INDIA_proj_seats_ma7": 252.86,
+      "INDIA_proj_seats_ma30": 252.5
+    },
+    {
+      "date": "2026-11-02",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.71,
+      "NDA_proj_seats_ma30": 274.73,
+      "INDIA_proj_seats_ma7": 252.86,
+      "INDIA_proj_seats_ma30": 252.47
+    },
+    {
+      "date": "2026-11-03",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.71,
+      "NDA_proj_seats_ma30": 274.77,
+      "INDIA_proj_seats_ma7": 252.71,
+      "INDIA_proj_seats_ma30": 252.43
+    },
+    {
+      "date": "2026-11-04",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.71,
+      "NDA_proj_seats_ma30": 274.8,
+      "INDIA_proj_seats_ma7": 252.57,
+      "INDIA_proj_seats_ma30": 252.4
+    },
+    {
+      "date": "2026-11-05",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 274.86,
+      "NDA_proj_seats_ma30": 274.83,
+      "INDIA_proj_seats_ma7": 252.43,
+      "INDIA_proj_seats_ma30": 252.37
+    },
+    {
+      "date": "2026-11-06",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.9,
+      "INDIA_proj_seats_ma7": 252.29,
+      "INDIA_proj_seats_ma30": 252.3
+    },
+    {
+      "date": "2026-11-07",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.0,
+      "NDA_proj_seats_ma30": 274.93,
+      "INDIA_proj_seats_ma7": 252.14,
+      "INDIA_proj_seats_ma30": 252.23
+    },
+    {
+      "date": "2026-11-08",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.14,
+      "NDA_proj_seats_ma30": 275.0,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-09",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.14,
+      "NDA_proj_seats_ma30": 275.0,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-10",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.14,
+      "NDA_proj_seats_ma30": 275.0,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-11",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.29,
+      "NDA_proj_seats_ma30": 275.03,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-12",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.29,
+      "NDA_proj_seats_ma30": 275.0,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-13",
+      "NDA_proj_seats": 275,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.29,
+      "NDA_proj_seats_ma30": 275.0,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-14",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.43,
+      "NDA_proj_seats_ma30": 275.03,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-15",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.43,
+      "NDA_proj_seats_ma30": 275.07,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-16",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.57,
+      "NDA_proj_seats_ma30": 275.1,
+      "INDIA_proj_seats_ma7": 252.0,
+      "INDIA_proj_seats_ma30": 252.2
+    },
+    {
+      "date": "2026-11-17",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 251,
+      "NDA_proj_seats_ma7": 275.71,
+      "NDA_proj_seats_ma30": 275.13,
+      "INDIA_proj_seats_ma7": 251.86,
+      "INDIA_proj_seats_ma30": 252.17
+    },
+    {
+      "date": "2026-11-18",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 251,
+      "NDA_proj_seats_ma7": 275.71,
+      "NDA_proj_seats_ma30": 275.17,
+      "INDIA_proj_seats_ma7": 251.71,
+      "INDIA_proj_seats_ma30": 252.13
+    },
+    {
+      "date": "2026-11-19",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 275.86,
+      "NDA_proj_seats_ma30": 275.2,
+      "INDIA_proj_seats_ma7": 251.71,
+      "INDIA_proj_seats_ma30": 252.13
+    },
+    {
+      "date": "2026-11-20",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 251,
+      "NDA_proj_seats_ma7": 276.0,
+      "NDA_proj_seats_ma30": 275.23,
+      "INDIA_proj_seats_ma7": 251.57,
+      "INDIA_proj_seats_ma30": 252.1
+    },
+    {
+      "date": "2026-11-21",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 252,
+      "NDA_proj_seats_ma7": 276.0,
+      "NDA_proj_seats_ma30": 275.27,
+      "INDIA_proj_seats_ma7": 251.57,
+      "INDIA_proj_seats_ma30": 252.1
+    },
+    {
+      "date": "2026-11-22",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 251,
+      "NDA_proj_seats_ma7": 276.0,
+      "NDA_proj_seats_ma30": 275.3,
+      "INDIA_proj_seats_ma7": 251.43,
+      "INDIA_proj_seats_ma30": 252.07
+    },
+    {
+      "date": "2026-11-23",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 251,
+      "NDA_proj_seats_ma7": 276.0,
+      "NDA_proj_seats_ma30": 275.33,
+      "INDIA_proj_seats_ma7": 251.29,
+      "INDIA_proj_seats_ma30": 252.03
+    },
+    {
+      "date": "2026-11-24",
+      "NDA_proj_seats": 276,
+      "INDIA_proj_seats": 251,
+      "NDA_proj_seats_ma7": 276.0,
+      "NDA_proj_seats_ma30": 275.37,
+      "INDIA_proj_seats_ma7": 251.29,
+      "INDIA_proj_seats_ma30": 252.0
     }
   ],
   "sentiment_breakdown": {
-    "as_of_date": "2026-10-05",
+    "as_of_date": "2026-11-24",
     "contributions": [
       {
         "tracker_id": 4,
         "tracker_name": "Index of Inflation",
         "metric_name": "Current expenses have become difficult to manage",
-        "share": 68.25,
+        "share": 67.09,
         "polarity": -1.0,
         "weight": 1.6,
-        "contribution": -10.725
-      },
-      {
-        "tracker_id": 6,
-        "tracker_name": "Self Nation",
-        "metric_name": "My life & the country both are in a poor state",
-        "share": 31.93,
-        "polarity": -1.0,
-        "weight": 1.8,
-        "contribution": -6.842
-      },
-      {
-        "tracker_id": 5,
-        "tracker_name": "Index of Optimism",
-        "metric_name": "Will Deteriorate",
-        "share": 32.66,
-        "polarity": -1.0,
-        "weight": 1.5,
-        "contribution": -6.065
-      },
-      {
-        "tracker_id": 6,
-        "tracker_name": "Self Nation",
-        "metric_name": "The country is moving forward and my life too",
-        "share": 37.02,
-        "polarity": 1.0,
-        "weight": 1.35,
-        "contribution": 5.95
+        "contribution": -10.543
       },
       {
         "tracker_id": 5,
         "tracker_name": "Index of Optimism",
         "metric_name": "Will Improve",
-        "share": 31.77,
+        "share": 36.1,
         "polarity": 1.0,
         "weight": 1.5,
-        "contribution": 5.9
+        "contribution": 6.704
+      },
+      {
+        "tracker_id": 6,
+        "tracker_name": "Self Nation",
+        "metric_name": "My life & the country both are in a poor state",
+        "share": 29.23,
+        "polarity": -1.0,
+        "weight": 1.8,
+        "contribution": -6.264
+      },
+      {
+        "tracker_id": 6,
+        "tracker_name": "Self Nation",
+        "metric_name": "The country is moving forward and my life too",
+        "share": 38.35,
+        "polarity": 1.0,
+        "weight": 1.35,
+        "contribution": 6.163
       },
       {
         "tracker_id": 3,
         "tracker_name": "Index of Income Expenditure",
         "metric_name": "Income went down while the expenditure went up",
-        "share": 40.9,
+        "share": 38.8,
         "polarity": -1.0,
         "weight": 1.5,
-        "contribution": -5.843
+        "contribution": -5.543
       },
       {
-        "tracker_id": 2,
-        "tracker_name": "Quality of Life Index",
-        "metric_name": "Deteriorated",
-        "share": 32.51,
+        "tracker_id": 5,
+        "tracker_name": "Index of Optimism",
+        "metric_name": "Will Deteriorate",
+        "share": 28.87,
         "polarity": -1.0,
-        "weight": 1.4,
-        "contribution": -5.573
+        "weight": 1.5,
+        "contribution": -5.362
       },
       {
         "tracker_id": 2,
         "tracker_name": "Quality of Life Index",
         "metric_name": "Improved",
-        "share": 27.33,
+        "share": 31.27,
         "polarity": 1.0,
         "weight": 1.3,
-        "contribution": 4.35
+        "contribution": 4.978
       },
       {
-        "tracker_id": 1,
-        "tracker_name": "National Issues",
-        "metric_name": "Unemployment",
-        "share": 24.94,
+        "tracker_id": 2,
+        "tracker_name": "Quality of Life Index",
+        "metric_name": "Deteriorated",
+        "share": 28.58,
         "polarity": -1.0,
-        "weight": 1.5,
-        "contribution": -3.207
+        "weight": 1.4,
+        "contribution": -4.899
       },
       {
         "tracker_id": 1,
         "tracker_name": "National Issues",
         "metric_name": "Rising Prices",
-        "share": 24.04,
+        "share": 23.45,
         "polarity": -1.0,
         "weight": 1.5,
-        "contribution": -3.091
+        "contribution": -3.015
+      },
+      {
+        "tracker_id": 1,
+        "tracker_name": "National Issues",
+        "metric_name": "Unemployment",
+        "share": 23.11,
+        "polarity": -1.0,
+        "weight": 1.5,
+        "contribution": -2.971
       },
       {
         "tracker_id": 3,
         "tracker_name": "Index of Income Expenditure",
         "metric_name": "Income remained the same while expenditure went up",
-        "share": 33.0,
+        "share": 34.08,
         "polarity": -0.7,
         "weight": 1.1,
-        "contribution": -2.42
-      },
-      {
-        "tracker_id": 6,
-        "tracker_name": "Self Nation",
-        "metric_name": "The country is moving forward but not my life",
-        "share": 21.89,
-        "polarity": 0.25,
-        "weight": 0.9,
-        "contribution": 0.586
+        "contribution": -2.499
       },
       {
         "tracker_id": 4,
         "tracker_name": "Index of Inflation",
         "metric_name": "Current expenses gone up; but still manageable",
-        "share": 23.76,
+        "share": 26.4,
         "polarity": -0.3,
         "weight": 0.8,
-        "contribution": -0.56
+        "contribution": -0.622
       },
       {
-        "tracker_id": 4,
-        "tracker_name": "Index of Inflation",
-        "metric_name": "Current expenses have gone down",
-        "share": 5.44,
-        "polarity": 1.0,
-        "weight": 1.0,
-        "contribution": 0.534
+        "tracker_id": 6,
+        "tracker_name": "Self Nation",
+        "metric_name": "The country is moving forward but not my life",
+        "share": 21.35,
+        "polarity": 0.25,
+        "weight": 0.9,
+        "contribution": 0.572
       },
       {
         "tracker_id": 1,
         "tracker_name": "National Issues",
         "metric_name": "Familiy Income Poverty",
-        "share": 4.19,
+        "share": 5.05,
         "polarity": -1.0,
         "weight": 1.2,
-        "contribution": -0.431
+        "contribution": -0.519
+      },
+      {
+        "tracker_id": 4,
+        "tracker_name": "Index of Inflation",
+        "metric_name": "Current expenses have gone down",
+        "share": 4.47,
+        "polarity": 1.0,
+        "weight": 1.0,
+        "contribution": 0.439
       },
       {
         "tracker_id": 1,
         "tracker_name": "National Issues",
         "metric_name": "Corruption",
-        "share": 4.53,
+        "share": 4.39,
         "polarity": -1.0,
         "weight": 1.0,
-        "contribution": -0.388
-      },
-      {
-        "tracker_id": 3,
-        "tracker_name": "Index of Income Expenditure",
-        "metric_name": "Income went down, expenditure remained the same",
-        "share": 3.77,
-        "polarity": -0.8,
-        "weight": 1.1,
-        "contribution": -0.316
+        "contribution": -0.376
       },
       {
         "tracker_id": 1,
         "tracker_name": "National Issues",
         "metric_name": "Electricity Road Water",
-        "share": 4.07,
+        "share": 4.66,
         "polarity": -1.0,
         "weight": 0.8,
-        "contribution": -0.279
+        "contribution": -0.32
+      },
+      {
+        "tracker_id": 3,
+        "tracker_name": "Index of Income Expenditure",
+        "metric_name": "Income went down, expenditure remained the same",
+        "share": 3.78,
+        "polarity": -0.8,
+        "weight": 1.1,
+        "contribution": -0.317
       },
       {
         "tracker_id": 3,
         "tracker_name": "Index of Income Expenditure",
         "metric_name": "Income increased and the expenditure went down or remained the same",
-        "share": 1.56,
+        "share": 1.76,
         "polarity": 1.0,
         "weight": 1.2,
-        "contribution": 0.178
+        "contribution": 0.201
       },
       {
         "tracker_id": 3,
         "tracker_name": "Index of Income Expenditure",
         "metric_name": "Income increased but the expenditure went up as well",
-        "share": 12.57,
+        "share": 13.12,
         "polarity": 0.2,
         "weight": 0.6,
-        "contribution": 0.144
+        "contribution": 0.15
       },
       {
         "tracker_id": 6,
         "tracker_name": "Self Nation",
         "metric_name": "My life is improving but the country is in poor state",
-        "share": 4.88,
+        "share": 5.48,
         "polarity": -0.25,
         "weight": 0.9,
-        "contribution": -0.131
+        "contribution": -0.147
       },
       {
         "tracker_id": 1,
         "tracker_name": "National Issues",
         "metric_name": "Terror Attacks",
-        "share": 0.48,
+        "share": 0.32,
         "polarity": 1.0,
         "weight": 0.9,
-        "contribution": 0.037
+        "contribution": 0.025
       },
       {
         "tracker_id": 1,
@@ -26491,7 +26941,7 @@
         "tracker_id": 1,
         "tracker_name": "National Issues",
         "metric_name": "Other Issues",
-        "share": 28.25,
+        "share": 29.36,
         "polarity": 0.0,
         "weight": 0.0,
         "contribution": 0.0
@@ -26500,7 +26950,7 @@
         "tracker_id": 1,
         "tracker_name": "National Issues",
         "metric_name": "Don't Know/Can't Say",
-        "share": 9.5,
+        "share": 9.66,
         "polarity": 0.0,
         "weight": 0.0,
         "contribution": 0.0
@@ -26509,7 +26959,7 @@
         "tracker_id": 2,
         "tracker_name": "Quality of Life Index",
         "metric_name": "Remained the same",
-        "share": 38.6,
+        "share": 38.58,
         "polarity": 0.0,
         "weight": 0.2,
         "contribution": 0.0
@@ -26518,7 +26968,7 @@
         "tracker_id": 2,
         "tracker_name": "Quality of Life Index",
         "metric_name": "Don't Know/Can't Say",
-        "share": 1.56,
+        "share": 1.57,
         "polarity": 0.0,
         "weight": 0.0,
         "contribution": 0.0
@@ -26527,7 +26977,7 @@
         "tracker_id": 3,
         "tracker_name": "Index of Income Expenditure",
         "metric_name": "Income & expenditure both are same",
-        "share": 5.2,
+        "share": 5.34,
         "polarity": 0.0,
         "weight": 0.2,
         "contribution": 0.0
@@ -26536,7 +26986,7 @@
         "tracker_id": 3,
         "tracker_name": "Index of Income Expenditure",
         "metric_name": "Others/Don't Know/Can't Say",
-        "share": 3.0,
+        "share": 3.12,
         "polarity": 0.0,
         "weight": 0.0,
         "contribution": 0.0
@@ -26545,7 +26995,7 @@
         "tracker_id": 4,
         "tracker_name": "Index of Inflation",
         "metric_name": "Others/DK/CS",
-        "share": 2.55,
+        "share": 2.04,
         "polarity": 0.0,
         "weight": 0.0,
         "contribution": 0.0
@@ -26554,7 +27004,7 @@
         "tracker_id": 5,
         "tracker_name": "Index of Optimism",
         "metric_name": "Will remain the same",
-        "share": 13.64,
+        "share": 15.23,
         "polarity": 0.0,
         "weight": 0.2,
         "contribution": 0.0
@@ -26563,7 +27013,7 @@
         "tracker_id": 5,
         "tracker_name": "Index of Optimism",
         "metric_name": "Don't Know/Can't Say",
-        "share": 21.93,
+        "share": 19.8,
         "polarity": 0.0,
         "weight": 0.0,
         "contribution": 0.0
@@ -26572,54 +27022,54 @@
         "tracker_id": 6,
         "tracker_name": "Self Nation",
         "metric_name": "Don't Know/Can't Say",
-        "share": 4.28,
+        "share": 5.59,
         "polarity": 0.0,
         "weight": 0.0,
         "contribution": 0.0
       }
     ],
-    "positive_total": 17.679,
-    "negative_total": -45.871
+    "positive_total": 19.232,
+    "negative_total": -43.397
   },
   "ml_comparison": {
-    "as_of_date": "2026-10-05",
+    "as_of_date": "2026-11-24",
     "models": [
       {
-        "NDA": 274,
-        "INDIA": 253,
+        "NDA": 276,
+        "INDIA": 251,
         "OTHERS": 16,
         "model": "Extended Cube Law (k=2.65)",
         "note": "Structural model, exponent fitted jointly on 2019 and 2024.",
         "majority_winner": "NDA"
       },
       {
-        "NDA": 268,
-        "INDIA": 244,
+        "NDA": 270,
+        "INDIA": 242,
         "OTHERS": 31,
         "model": "Softmax Swing Transfer (T=13.25)",
         "note": "Temperature fitted across observed elections; softer tail than cube law.",
         "majority_winner": "Hung Parliament"
       },
       {
-        "NDA": 271,
-        "INDIA": 256,
+        "NDA": 276,
+        "INDIA": 251,
         "OTHERS": 16,
         "model": "Ridge Regression",
         "note": "Linear fit on tracker nets, in-sample R2 0.946.",
-        "majority_winner": "Hung Parliament"
+        "majority_winner": "NDA"
       },
       {
-        "NDA": 274,
-        "INDIA": 253,
+        "NDA": 276,
+        "INDIA": 251,
         "OTHERS": 16,
         "model": "Gradient Boosted Trees",
         "note": "Non-linear fit on tracker nets, in-sample R2 0.998.",
         "majority_winner": "NDA"
       },
       {
-        "NDA": 273,
-        "INDIA": 260,
-        "OTHERS": 10,
+        "NDA": 274,
+        "INDIA": 258,
+        "OTHERS": 11,
         "model": "Uniform Regional Swing",
         "note": "National swing applied per state, weighted by seat marginality.",
         "majority_winner": "NDA"
@@ -26690,8 +27140,8 @@
     ],
     "data_range": {
       "first_date": "2019-01-01",
-      "last_date": "2026-10-05",
-      "rows": 2835
+      "last_date": "2026-11-24",
+      "rows": 2885
     }
   },
   "metrics_catalog": {
@@ -26705,10 +27155,10 @@
         "endpoint": "t160.json",
         "polarity": -1.0,
         "weight": 1.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 4.53
+        "last_date": "2026-11-24",
+        "latest_value": 4.39
       },
       {
         "tracker_id": 1,
@@ -26719,10 +27169,10 @@
         "endpoint": "t161.json",
         "polarity": -1.0,
         "weight": 1.5,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 24.94
+        "last_date": "2026-11-24",
+        "latest_value": 23.11
       },
       {
         "tracker_id": 1,
@@ -26733,10 +27183,10 @@
         "endpoint": "t162.json",
         "polarity": -1.0,
         "weight": 1.2,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 4.19
+        "last_date": "2026-11-24",
+        "latest_value": 5.05
       },
       {
         "tracker_id": 1,
@@ -26747,10 +27197,10 @@
         "endpoint": "t163.json",
         "polarity": -1.0,
         "weight": 1.5,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 24.04
+        "last_date": "2026-11-24",
+        "latest_value": 23.45
       },
       {
         "tracker_id": 1,
@@ -26761,10 +27211,10 @@
         "endpoint": "t164.json",
         "polarity": -1.0,
         "weight": 0.8,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 4.07
+        "last_date": "2026-11-24",
+        "latest_value": 4.66
       },
       {
         "tracker_id": 1,
@@ -26775,10 +27225,10 @@
         "endpoint": "t165.json",
         "polarity": 1.0,
         "weight": 0.9,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 0.48
+        "last_date": "2026-11-24",
+        "latest_value": 0.32
       },
       {
         "tracker_id": 1,
@@ -26789,9 +27239,9 @@
         "endpoint": "t166.json",
         "polarity": -0.5,
         "weight": 0.6,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
+        "last_date": "2026-11-24",
         "latest_value": 0.0
       },
       {
@@ -26803,10 +27253,10 @@
         "endpoint": "t167.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 28.25
+        "last_date": "2026-11-24",
+        "latest_value": 29.36
       },
       {
         "tracker_id": 1,
@@ -26817,10 +27267,10 @@
         "endpoint": "t168.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 9.5
+        "last_date": "2026-11-24",
+        "latest_value": 9.66
       },
       {
         "tracker_id": 2,
@@ -26831,10 +27281,10 @@
         "endpoint": "t120.json",
         "polarity": 1.0,
         "weight": 1.3,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 27.33
+        "last_date": "2026-11-24",
+        "latest_value": 31.27
       },
       {
         "tracker_id": 2,
@@ -26845,10 +27295,10 @@
         "endpoint": "t121.json",
         "polarity": 0.0,
         "weight": 0.2,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 38.6
+        "last_date": "2026-11-24",
+        "latest_value": 38.58
       },
       {
         "tracker_id": 2,
@@ -26859,10 +27309,10 @@
         "endpoint": "t122.json",
         "polarity": -1.0,
         "weight": 1.4,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 32.51
+        "last_date": "2026-11-24",
+        "latest_value": 28.58
       },
       {
         "tracker_id": 2,
@@ -26873,10 +27323,10 @@
         "endpoint": "t123.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 1.56
+        "last_date": "2026-11-24",
+        "latest_value": 1.57
       },
       {
         "tracker_id": 3,
@@ -26887,10 +27337,10 @@
         "endpoint": "t260.json",
         "polarity": 0.2,
         "weight": 0.6,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 12.57
+        "last_date": "2026-11-24",
+        "latest_value": 13.12
       },
       {
         "tracker_id": 3,
@@ -26901,10 +27351,10 @@
         "endpoint": "t261.json",
         "polarity": -0.7,
         "weight": 1.1,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 33.0
+        "last_date": "2026-11-24",
+        "latest_value": 34.08
       },
       {
         "tracker_id": 3,
@@ -26915,10 +27365,10 @@
         "endpoint": "t262.json",
         "polarity": -1.0,
         "weight": 1.5,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 40.9
+        "last_date": "2026-11-24",
+        "latest_value": 38.8
       },
       {
         "tracker_id": 3,
@@ -26929,10 +27379,10 @@
         "endpoint": "t263.json",
         "polarity": 1.0,
         "weight": 1.2,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 1.56
+        "last_date": "2026-11-24",
+        "latest_value": 1.76
       },
       {
         "tracker_id": 3,
@@ -26943,10 +27393,10 @@
         "endpoint": "t264.json",
         "polarity": -0.8,
         "weight": 1.1,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 3.77
+        "last_date": "2026-11-24",
+        "latest_value": 3.78
       },
       {
         "tracker_id": 3,
@@ -26957,10 +27407,10 @@
         "endpoint": "t265.json",
         "polarity": 0.0,
         "weight": 0.2,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 5.2
+        "last_date": "2026-11-24",
+        "latest_value": 5.34
       },
       {
         "tracker_id": 3,
@@ -26971,10 +27421,10 @@
         "endpoint": "t266.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 3.0
+        "last_date": "2026-11-24",
+        "latest_value": 3.12
       },
       {
         "tracker_id": 4,
@@ -26985,10 +27435,10 @@
         "endpoint": "t270.json",
         "polarity": -0.3,
         "weight": 0.8,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 23.76
+        "last_date": "2026-11-24",
+        "latest_value": 26.4
       },
       {
         "tracker_id": 4,
@@ -26999,10 +27449,10 @@
         "endpoint": "t271.json",
         "polarity": -1.0,
         "weight": 1.6,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 68.25
+        "last_date": "2026-11-24",
+        "latest_value": 67.09
       },
       {
         "tracker_id": 4,
@@ -27013,10 +27463,10 @@
         "endpoint": "t272.json",
         "polarity": 1.0,
         "weight": 1.0,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 5.44
+        "last_date": "2026-11-24",
+        "latest_value": 4.47
       },
       {
         "tracker_id": 4,
@@ -27027,10 +27477,10 @@
         "endpoint": "t273.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2551,
+        "points": 2601,
         "first_date": "2019-10-12",
-        "last_date": "2026-10-05",
-        "latest_value": 2.55
+        "last_date": "2026-11-24",
+        "latest_value": 2.04
       },
       {
         "tracker_id": 5,
@@ -27041,10 +27491,10 @@
         "endpoint": "t130.json",
         "polarity": 1.0,
         "weight": 1.5,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 31.77
+        "last_date": "2026-11-24",
+        "latest_value": 36.1
       },
       {
         "tracker_id": 5,
@@ -27055,10 +27505,10 @@
         "endpoint": "t131.json",
         "polarity": 0.0,
         "weight": 0.2,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 13.64
+        "last_date": "2026-11-24",
+        "latest_value": 15.23
       },
       {
         "tracker_id": 5,
@@ -27069,10 +27519,10 @@
         "endpoint": "t132.json",
         "polarity": -1.0,
         "weight": 1.5,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 32.66
+        "last_date": "2026-11-24",
+        "latest_value": 28.87
       },
       {
         "tracker_id": 5,
@@ -27083,10 +27533,10 @@
         "endpoint": "t133.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 21.93
+        "last_date": "2026-11-24",
+        "latest_value": 19.8
       },
       {
         "tracker_id": 6,
@@ -27097,10 +27547,10 @@
         "endpoint": "t140.json",
         "polarity": 0.25,
         "weight": 0.9,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 21.89
+        "last_date": "2026-11-24",
+        "latest_value": 21.35
       },
       {
         "tracker_id": 6,
@@ -27111,10 +27561,10 @@
         "endpoint": "t141.json",
         "polarity": 1.0,
         "weight": 1.35,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 37.02
+        "last_date": "2026-11-24",
+        "latest_value": 38.35
       },
       {
         "tracker_id": 6,
@@ -27125,10 +27575,10 @@
         "endpoint": "t142.json",
         "polarity": -0.25,
         "weight": 0.9,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 4.88
+        "last_date": "2026-11-24",
+        "latest_value": 5.48
       },
       {
         "tracker_id": 6,
@@ -27139,10 +27589,10 @@
         "endpoint": "t143.json",
         "polarity": -1.0,
         "weight": 1.8,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 31.93
+        "last_date": "2026-11-24",
+        "latest_value": 29.23
       },
       {
         "tracker_id": 6,
@@ -27153,10 +27603,10 @@
         "endpoint": "t144.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 4.28
+        "last_date": "2026-11-24",
+        "latest_value": 5.59
       },
       {
         "tracker_id": 7,
@@ -27167,10 +27617,10 @@
         "endpoint": "t220.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 20.91
+        "last_date": "2026-11-24",
+        "latest_value": 23.0
       },
       {
         "tracker_id": 7,
@@ -27181,10 +27631,10 @@
         "endpoint": "t221.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 2.15
+        "last_date": "2026-11-24",
+        "latest_value": 1.91
       },
       {
         "tracker_id": 7,
@@ -27195,10 +27645,10 @@
         "endpoint": "t222.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 7.04
+        "last_date": "2026-11-24",
+        "latest_value": 5.82
       },
       {
         "tracker_id": 7,
@@ -27209,10 +27659,10 @@
         "endpoint": "t223.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 0.45
+        "last_date": "2026-11-24",
+        "latest_value": 0.37
       },
       {
         "tracker_id": 7,
@@ -27223,10 +27673,10 @@
         "endpoint": "t224.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 57.49
+        "last_date": "2026-11-24",
+        "latest_value": 57.27
       },
       {
         "tracker_id": 7,
@@ -27237,10 +27687,10 @@
         "endpoint": "t225.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 0.33
+        "last_date": "2026-11-24",
+        "latest_value": 0.36
       },
       {
         "tracker_id": 7,
@@ -27251,10 +27701,10 @@
         "endpoint": "t226.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 5.88
+        "last_date": "2026-11-24",
+        "latest_value": 5.45
       },
       {
         "tracker_id": 7,
@@ -27265,10 +27715,10 @@
         "endpoint": "t227.json",
         "polarity": 0.0,
         "weight": 0.0,
-        "points": 2835,
+        "points": 2885,
         "first_date": "2019-01-01",
-        "last_date": "2026-10-05",
-        "latest_value": 2.49
+        "last_date": "2026-11-24",
+        "latest_value": 1.82
       }
     ]
   },
@@ -27352,14 +27802,14 @@
     }
   },
   "data_status": {
-    "local_latest_date": "2026-10-05",
-    "last_update": "2026-11-01T10:35:43+00:00",
+    "local_latest_date": "2026-11-24",
+    "last_update": "2026-12-24T03:09:29+00:00",
     "master_csv_exists": true
   },
   "majority_threshold": 272,
   "headline": {
-    "value": 274,
+    "value": 276,
     "unit": "NDA seats",
-    "as_of": "2026-10-05"
+    "as_of": "2026-11-24"
   }
 }

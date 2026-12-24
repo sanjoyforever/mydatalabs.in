@@ -1,11 +1,23 @@
 {
-  "started_at": "2026-11-01T10:35:40+00:00",
+  "started_at": "2026-12-24T03:09:17+00:00",
   "forced": false,
-  "local_latest_date": "2026-10-05",
-  "remote_latest_date": "2026-10-05",
-  "status": "up_to_date",
-  "reason": "no_new_data",
-  "new_rows": 0,
-  "finished_at": "2026-11-01T10:35:43+00:00",
-  "duration_seconds": 2.9
+  "local_latest_date": "2026-11-24",
+  "remote_latest_date": "2026-11-24",
+  "status": "updated",
+  "reason": "new_data",
+  "rows_before": 2835,
+  "rows_after": 2885,
+  "new_rows": 50,
+  "metrics": 41,
+  "derived": {
+    "calibration": {
+      "cube_exponent": 2.655,
+      "slope": 0.036668,
+      "intercept": 44.244889
+    },
+    "projections_rows": 2885,
+    "latest_nda_seats": 276
+  },
+  "finished_at": "2026-12-24T03:09:29+00:00",
+  "duration_seconds": 11.67
 }
